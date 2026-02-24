@@ -222,3 +222,5 @@ technique11 AdvancedTechnique
         SetPixelShader( CompileShader( ps_5_0, PS_Main() ) );
     }
 }
+# OUTPUT
+https://i.supaimg.com/b07f367b-02ce-46e8-be00-5734adffe9c9/f869ab07-710b-4a51-9098-18303bb1a5c3.png
